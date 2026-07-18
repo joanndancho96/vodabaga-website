@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FDFBF7;
+    color: #2C2C2C;
+  }
+
+  body {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    overflow-x: hidden;
+  }
+
+  /* Luxury Editorial Heading Font Token Override */
+  h1, h2, h3, h4, .font-serif {
+    font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+    letter-spacing: -0.02em;
+  }
+
+  /* Structural Spacing Adjustments for Premium Layout Grid */
+  section {
+    position: relative;
+    clear: both;
+  }
+}
+
+@layer utilities {
+  /* Cinematic Fade-In Animations for Hero Section Loading */
+  .animate-fade-in {
+    animation: fadeIn 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
