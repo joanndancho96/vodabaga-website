@@ -9,6 +9,9 @@ export function createRouter() {
   });
 }
 
+// Map it so the builder can find it under the other name
+export const getRouter = createRouter;
+
 declare module '@tanstack/react-router' {
   interface Register {
     router: ReturnType<typeof createRouter>;

@@ -130,3 +130,6 @@ export function Blog() {
     </section>
   );
 }
+
+// Export it as BlogSection too so the app doesn't break
+export { Blog as BlogSection };s
